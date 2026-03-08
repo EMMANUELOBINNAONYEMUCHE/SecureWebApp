@@ -1,0 +1,12 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Secure Web App";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to Secure Web App</h1>
+    <p>Environment: <strong>@(System.Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT") ?? "Unknown")</strong></p>
+    <p>Secret Status: <strong>Unavailable</strong></p>
+    <p><a href="/health">Health Check</a></p>
+</div>
